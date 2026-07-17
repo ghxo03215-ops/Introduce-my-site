@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="황호태">
+  <rect width="64" height="64" rx="10" fill="#0b0b0f"/>
+  <rect x="8" y="8" width="48" height="48" rx="6" fill="#13111c" stroke="#545260"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#b98cf0">ㅎ</text>
+</svg>
